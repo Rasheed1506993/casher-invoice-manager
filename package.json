@@ -1,0 +1,23 @@
+{
+  "name": "casher-invoice-manager",
+  "version": "1.0.0",
+  "description": "Web-based invoice manager for Kashier POS SQLite databases",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "invoice",
+    "kashier",
+    "pos",
+    "sqlite"
+  ],
+  "author": "Rasheed",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "pdfkit": "^0.19.1",
+    "sql.js": "^1.14.1"
+  }
+}
